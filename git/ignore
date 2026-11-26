@@ -3,3 +3,4 @@
 .sisyphus/
 .node_modules/
 .playwright-mcp/
+.envrc
